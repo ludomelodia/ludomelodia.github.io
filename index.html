@@ -325,6 +325,9 @@
       cursor: pointer;
       transition: transform 0.2s, box-shadow 0.2s;
     }
+    .demo-video { margin: 0.8rem 0 0; }
+    .demo-video video { display: block; width: 100%; max-width: 640px; border-radius: 8px; border: 1px solid var(--pink-100); background: #000; }
+    .demo-video figcaption { font-size: 0.75rem; color: var(--gray-500); margin-top: 0.3rem; }
     .email-quote { margin: 0.5rem 0 0.3rem; }
     .email-quote img {
       display: block; width: 100%; max-width: 640px; height: auto;
@@ -474,8 +477,16 @@
         <figure><img src="images/forge-drymate-side.jpg" alt="Side view of DryMate with breadboard and dispensing plate" onclick="openLightbox(this)"><figcaption>Side view</figcaption></figure>
         <figure><img src="images/forge-drymate-containers.jpg" alt="DryMate ingredient containers mounted on the acrylic top" onclick="openLightbox(this)"><figcaption>Ingredient containers</figcaption></figure>
         <figure><img src="images/forge-team.jpg" alt="Forge team with DryMate" onclick="openLightbox(this)"><figcaption>Our team with DryMate</figcaption></figure>
+        <figure><img src="images/forge-pcb-layout.jpg" alt="DryMate PCB layout in KiCad showing front and back copper traces" onclick="openLightbox(this)" style="object-fit: contain; background: #fff;"><figcaption>PCB layout (KiCad)</figcaption></figure>
+        <figure><img src="images/forge-pcb-3d.jpg" alt="3D render of the DryMate PCB from KiCad" onclick="openLightbox(this)" style="object-fit: contain; background: #fff;"><figcaption>PCB 3D render (KiCad)</figcaption></figure>
         <figure><img src="images/forge-drymate-logo.jpg" alt="DryMate logo" onclick="openLightbox(this)" style="object-fit: contain; background: #fff;"><figcaption>DryMate logo</figcaption></figure>
       </div>
+      <figure class="demo-video">
+        <video controls preload="metadata" playsinline poster="images/drymate-demo-poster.jpg">
+          <source src="images/drymate-demo.mp4" type="video/mp4">
+        </video>
+        <figcaption>DryMate demo</figcaption>
+      </figure>
     </div>
 
     <div class="entry">
