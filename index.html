@@ -325,6 +325,13 @@
       cursor: pointer;
       transition: transform 0.2s, box-shadow 0.2s;
     }
+    .email-quote { margin: 0.5rem 0 0.3rem; }
+    .email-quote img {
+      display: block; width: 100%; max-width: 640px; height: auto;
+      background: var(--white); border: 1px solid var(--pink-100); border-radius: 8px;
+      padding: 0.5rem 0.7rem; cursor: pointer; box-sizing: border-box;
+    }
+    .email-quote figcaption { font-size: 0.75rem; color: var(--gray-500); margin-top: 0.3rem; }
     .gallery-small {
       grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
       margin-top: 0.6rem;
@@ -452,13 +459,13 @@
     <div class="entry">
       <div class="entry-header">
         <h3>Forge: a Sherman Center Program, Northeastern University</h3>
-        <span class="date">September 2026 – Present</span>
+        <span class="date">September – December 2026</span>
       </div>
       <p class="entry-role">Hardware Product Lab Member, Electrical Engineer — DryMate: Dry Ingredient Dispenser</p>
       <ul>
-        <li>As one of the team's electrical engineers, I programmed the Arduino, assembled the electronics, and worked on PCB design in KiCad to customize the board</li>
+        <li>Our team built DryMate, a cooking robot that stores dry ingredients and, at the press of a button, dispenses them in preset measurements, so there is no need to measure each ingredient out by hand</li>
+        <li>I came up with the product idea, and as one of the team's electrical engineers, I helped to program the Arduino, assemble the electronics, and worked on PCB design in KiCad to customize the board</li>
         <li>The PCB, Arduino, touchscreen, force sensors, and motors all communicated over I2C</li>
-        <li>Our team built DryMate, a cooking robot that stored dry ingredients and, at the press of a button, dispensed them in preset measurements, so there was no need to measure each ingredient out by hand; I came up with the product idea</li>
         <li>Forge is Northeastern's student-run product development studio, where members completed a semester-long team project spanning electronics, CAD, and coding</li>
       </ul>
       <div class="gallery">
@@ -565,6 +572,9 @@
       <p class="entry-role">IoT Traffic-Light Model</p>
       <ul>
         <li>Since 2022, I have been designing and building an IoT traffic-light model to reduce the energy wasted by traffic lights that are always on</li>
+        <li>The project was inspired by my research on Hedy Lamarr, the actress who invented frequency hopping, and by my email exchange with her daughter
+          <figure class="email-quote"><img src="images/hedy-lamarr-daughter-email.png" alt="Email from Hedy Lamarr's daughter: What a nice email you sent me! ... I'm so happy that you are inspired by my mother and have chosen her to write about. She would be so happy to know that she is making a difference inspiring young women today!" onclick="openLightbox(this)"><figcaption>Reply from Hedy Lamarr's daughter</figcaption></figure>
+        </li>
         <li>Year 1: built a two-light intersection controlled by an Arduino Uno WiFi Rev2 that turns on only when a smartphone, representing a car, connects over Bluetooth Low Energy; across 10 trials, I recorded connection and disconnection distances, and the lights turned on and off with every successful connection</li>
         <li>Year 2: added a pedestrian component, in which a second Arduino with a GPS module sends its speed to the traffic light over WiFi using MQTT, and the light gives the green first to the pedestrian or the vehicle depending on the speed it receives; the model worked without error in all 20 trials</li>
         <li>Placed 3rd (2023) and 2nd (2024) at the Massachusetts Regional Science Fair, received the US Air Force Award, and advanced to state competitions</li>
@@ -583,6 +593,7 @@
         <a href="https://ludomelodia.github.io/smart-intersection/" target="_blank">🚦 Live Simulation</a>
         <a href="images/traffic-light-research-year1.pdf" target="_blank">📄 Year 1 Research Paper</a>
         <a href="images/traffic-light-research-2024.pdf" target="_blank">📄 Year 2 Research Paper</a>
+        <a href="images/hedy-lamarr-research-paper.pdf" target="_blank">📄 Hedy Lamarr Research Paper</a>
       </div>
     </div>
   </section>
@@ -630,6 +641,9 @@
           <span class="skill-tag">Python</span>
           <span class="skill-tag">Arduino</span>
           <span class="skill-tag">MATLAB</span>
+          <span class="skill-tag">MicroPython</span>
+          <span class="skill-tag">ROS</span>
+          <span class="skill-tag">Linux</span>
         </div>
       </div>
       <div class="skill-card">
@@ -642,7 +656,7 @@
           <span class="skill-tag">KiCad</span>
           <span class="skill-tag">GitHub</span>
           <span class="skill-tag">Intel Quartus Prime</span>
-          <span class="skill-tag">LTSpice</span>
+          <span class="skill-tag">LTspice</span>
           <span class="skill-tag">Arduino IDE</span>
           <span class="skill-tag">Thonny IDE</span>
         </div>
@@ -653,9 +667,11 @@
           <span class="skill-tag">Soldering</span>
           <span class="skill-tag">3D Printing</span>
           <span class="skill-tag">Laser Cutting</span>
+          <span class="skill-tag">Woodshop Tools</span>
+          <span class="skill-tag">Raspberry Pi Pico</span>
           <span class="skill-tag">Digital Multimeters</span>
           <span class="skill-tag">Oscilloscopes</span>
-          <span class="skill-tag">Waveform Generators</span>
+          <span class="skill-tag">Function Generators</span>
         </div>
       </div>
       <div class="skill-card">
@@ -669,6 +685,7 @@
       <div class="skill-card">
         <h4>Interests</h4>
         <div class="skill-tags">
+          <span class="skill-tag">Ethical AI</span>
           <span class="skill-tag">Human-Centered AI</span>
           <span class="skill-tag">Intelligent Infrastructure</span>
           <span class="skill-tag">Hardware/Software Co-Design</span>
@@ -676,7 +693,7 @@
           <span class="skill-tag">Running</span>
           <span class="skill-tag">Hiking</span>
           <span class="skill-tag">Camping</span>
-          <span class="skill-tag">Stargazing</span>
+          <span class="skill-tag">Astronomy</span>
           <span class="skill-tag">Travel</span>
           <span class="skill-tag">Cooking</span>
           <span class="skill-tag">Volunteering</span>
