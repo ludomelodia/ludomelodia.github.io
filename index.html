@@ -491,6 +491,27 @@
 
     <div class="entry">
       <div class="entry-header">
+        <h3>Motion-Activated Spider Robot — Northeastern University</h3>
+        <span class="date">Fall 2026</span>
+      </div>
+      <p class="entry-role">EECE 2160 Introduction to Embedded Systems — Final Project</p>
+      <ul>
+        <li>In EECE 2160 (Introduction to Embedded Systems), our four-person team programmed a hexapod spider robot to walk and to fire a Nerf blaster when it detects motion</li>
+        <li>We rewrote the C++ walking code so the robot stands up without jittering, walks forward and backward, turns, and follows square and circular paths using a two-tripod gait</li>
+        <li>We connected an HC-SR501 PIR motion sensor to the DE10-Nano's FPGA and memory-mapped it as a 1-bit PIO in Platform Designer; it drives an RC servo that pulls the blaster's trigger when motion is detected</li>
+        <li>We first built and tested the sensor circuit and memory mapping as a Quartus project on a DE1-SoC FPGA board, checking the sensor output with an ADALM2000 oscilloscope, then moved the design onto the spider's DE10-Nano</li>
+      </ul>
+      <div class="gallery">
+        <figure><img src="images/spider-sensor-test.jpg" alt="PIR sensor and trigger servo wired to a DE1-SoC FPGA board, with an ADALM2000" onclick="openLightbox(this)"><figcaption>Sensor testing on the DE1-SoC with the ADALM2000</figcaption></figure>
+        <figure><img src="images/spider-robot.jpg" alt="Hexapod spider robot with breadboard, PIR sensor, trigger servo, and Nerf blaster" onclick="openLightbox(this)"><figcaption>Spider with the Nerf blaster and trigger servo</figcaption></figure>
+      </div>
+      <div class="pdf-links">
+        <a href="images/spider-project-report.pdf" target="_blank">📄 Final Report</a>
+      </div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
         <h3>Motion Station: Boston Children's Museum Exhibit — Northeastern University</h3>
         <span class="date">January – May 2026</span>
       </div>
