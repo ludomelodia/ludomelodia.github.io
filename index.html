@@ -468,7 +468,10 @@
       <ul>
         <li>Our team built DryMate, a cooking robot that stores dry ingredients and, at the press of a button, dispenses them in preset measurements, so there is no need to measure each ingredient out by hand</li>
         <li>I came up with the product idea, and as one of the team's electrical engineers, I helped to program the Arduino, assemble the electronics, and worked on PCB design in KiCad to customize the board</li>
-        <li>The PCB, Arduino, touchscreen, force sensors, and motors all communicated over I2C</li>
+        <li>DryMate holds eight ingredient containers, each resting on two force sensors and fitted with its own agitator servo</li>
+        <li>The touchscreen controller, an ESP32-S3 programmed in Arduino, reads all 16 force sensors through four ADS1115 analog-to-digital converters and drives the eight servos through a PCA9685 PWM driver, with the PCB, touchscreen, force sensors, and servos all communicating over I2C</li>
+        <li>While a servo swings to release an ingredient, the controller tracks the container's weight, stops once the target amount is dispensed, and halts any container whose weight stops dropping</li>
+        <li>Users can enter amounts in grams, ounces, cups, tablespoons, or teaspoons, which the system converts to grams using each ingredient's density, save up to eight recipe presets, and control DryMate from their phone over its own Wi-Fi network</li>
         <li>Forge is Northeastern's student-run product development studio, where members completed a semester-long team project spanning electronics, CAD, and coding</li>
       </ul>
       <div class="gallery">
